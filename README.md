@@ -60,3 +60,6 @@ python -m pytest -v
 ### Module 8 — Data Science & Numerical Computing
 
 - **modul8_numpy.py** — NumPy array creation (`np.array`, `np.arange`), vectorization, and benchmark comparing pure Python loops against `np.sum()`.
+- **Modul8_Normalisierung/** — Loop vs. vectorized NumPy array normalization (`normalisierung.py`), `time.perf_counter()` benchmarking across 1,000 and 10,000,000 elements (`messung.py`), and `pytest` unit tests (`test_normalisierung.py`).
+
+- **Modul8_DataFrame_Analyse/** — Multi-condition pandas DataFrame filtering (`&`), `groupby().agg(["mean", "count"])` sensor analysis, interpretation (`analyse.py`), and `pytest` unit tests (`test_analyse.py`).
