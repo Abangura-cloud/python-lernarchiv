@@ -1,0 +1,9 @@
+- name: Änna
+  alter: 34
+  ort: Leipzig
+- name: Ben
+  alter: 28
+  ort: Graz
+- name: Clara
+  alter: 41
+  ort: Basel
